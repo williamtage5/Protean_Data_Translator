@@ -1,0 +1,362 @@
+[
+  {
+    "symbol": "TL2612",
+    "timestamp": 1795426249100,
+    "datetime": "2026-11-23T09:30:49.100000",
+    "source": "CFFEX",
+    "lastPrice": 118.150001,
+    "lastYTM": 0.0,
+    "preSettlementPrice": 118.200001,
+    "prevPrice": 118.150001,
+    "openPrice": 118.390001,
+    "closePrice": 0.0,
+    "settlementPrice": 0.0,
+    "bidPrice": [
+      118.13,
+      118.12,
+      118.11,
+      118.1,
+      118.09
+    ],
+    "bidQty": [
+      30,
+      51,
+      95,
+      132,
+      240
+    ],
+    "askPrice": [
+      118.15,
+      118.16,
+      118.17,
+      118.18,
+      118.19
+    ],
+    "askQty": [
+      10,
+      84,
+      101,
+      263,
+      55
+    ],
+    "volume": 79,
+    "turnover": 4377143600.0,
+    "openInterest": 82646,
+    "bidYTM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "askYTM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bidProvider": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "askProvider": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "symbol": "TL2612",
+    "timestamp": 1795426249600,
+    "datetime": "2026-11-23T09:30:49.600000",
+    "source": "CFFEX",
+    "lastPrice": 118.150001,
+    "lastYTM": 0.0,
+    "preSettlementPrice": 118.200001,
+    "prevPrice": 118.150001,
+    "openPrice": 118.390001,
+    "closePrice": 0.0,
+    "settlementPrice": 0.0,
+    "bidPrice": [
+      118.14,
+      118.13,
+      118.12,
+      118.11,
+      118.1
+    ],
+    "bidQty": [
+      29,
+      34,
+      55,
+      94,
+      138
+    ],
+    "askPrice": [
+      118.15,
+      118.16,
+      118.17,
+      118.18,
+      118.19
+    ],
+    "askQty": [
+      1,
+      61,
+      81,
+      124,
+      180
+    ],
+    "volume": 23,
+    "turnover": 4404317600.0,
+    "openInterest": 82654,
+    "bidYTM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "askYTM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bidProvider": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "askProvider": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "symbol": "TL2612",
+    "timestamp": 1795426250100,
+    "datetime": "2026-11-23T09:30:50.100000",
+    "source": "CFFEX",
+    "lastPrice": 118.140001,
+    "lastYTM": 0.0,
+    "preSettlementPrice": 118.200001,
+    "prevPrice": 118.150001,
+    "openPrice": 118.390001,
+    "closePrice": 0.0,
+    "settlementPrice": 0.0,
+    "bidPrice": [
+      118.14,
+      118.13,
+      118.12,
+      118.11,
+      118.1
+    ],
+    "bidQty": [
+      35,
+      59,
+      70,
+      132,
+      283
+    ],
+    "askPrice": [
+      118.15,
+      118.16,
+      118.17,
+      118.18,
+      118.19
+    ],
+    "askQty": [
+      4,
+      69,
+      64,
+      107,
+      275
+    ],
+    "volume": 14,
+    "turnover": 4420858400.0,
+    "openInterest": 82656,
+    "bidYTM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "askYTM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bidProvider": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "askProvider": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "symbol": "TL2612",
+    "timestamp": 1795426250600,
+    "datetime": "2026-11-23T09:30:50.600000",
+    "source": "CFFEX",
+    "lastPrice": 118.140001,
+    "lastYTM": 0.0,
+    "preSettlementPrice": 118.200001,
+    "prevPrice": 118.150001,
+    "openPrice": 118.390001,
+    "closePrice": 0.0,
+    "settlementPrice": 0.0,
+    "bidPrice": [
+      118.14,
+      118.13,
+      118.12,
+      118.11,
+      118.1
+    ],
+    "bidQty": [
+      34,
+      58,
+      70,
+      137,
+      288
+    ],
+    "askPrice": [
+      118.15,
+      118.16,
+      118.17,
+      118.18,
+      118.19
+    ],
+    "askQty": [
+      11,
+      67,
+      64,
+      107,
+      280
+    ],
+    "volume": 1,
+    "turnover": 4422039800.0,
+    "openInterest": 82656,
+    "bidYTM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "askYTM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bidProvider": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "askProvider": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "symbol": "TL2612",
+    "timestamp": 1795426251100,
+    "datetime": "2026-11-23T09:30:51.100000",
+    "source": "CFFEX",
+    "lastPrice": 118.150001,
+    "lastYTM": 0.0,
+    "preSettlementPrice": 118.200001,
+    "prevPrice": 118.150001,
+    "openPrice": 118.390001,
+    "closePrice": 0.0,
+    "settlementPrice": 0.0,
+    "bidPrice": [
+      118.14,
+      118.13,
+      118.12,
+      118.11,
+      118.1
+    ],
+    "bidQty": [
+      30,
+      58,
+      75,
+      137,
+      288
+    ],
+    "askPrice": [
+      118.15,
+      118.16,
+      118.17,
+      118.18,
+      118.19
+    ],
+    "askQty": [
+      18,
+      69,
+      67,
+      107,
+      280
+    ],
+    "volume": 5,
+    "turnover": 4427947300.0,
+    "openInterest": 82658,
+    "bidYTM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "askYTM": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bidProvider": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "askProvider": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  }
+]

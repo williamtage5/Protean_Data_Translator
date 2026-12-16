@@ -1,0 +1,5 @@
+[
+  "person_id -> id (ASCII digits to integer)",
+  "name -> profile.name",
+  "postal_code -> profile.postal_code (preserve leading zeros)"
+]

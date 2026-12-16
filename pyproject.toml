@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data-translator"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[project.scripts]
+data-translator = "data_translator.cli:main"
+
+[tool.setuptools]
+packages = {find = {where = ["src", "."], include = ["data_translator*", "converters*"], namespaces = false}}
+
+[tool.setuptools.package-dir]
+data_translator = "src/data_translator"
+converters = "converters"
+
+[tool.setuptools.package-data]
+converters = ["catalog.json", "**/*.json"]
+data_translator = ["ui_static/*", "ui_static/vendor/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+

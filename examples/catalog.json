@@ -1,0 +1,116 @@
+{
+  "ddb.cffex.depth@1": {
+    "description": "DDB/FICC 本地 Swordfish 缓存中的 CFFEX 国债期货原始逐笔盘口；22 列，保留数组、原始时间戳及零值。",
+    "fetch": {
+      "environment": "本机 Python 启动脚本内指定的 FICC .venv Python 3.11，使用既有 finonelib_ficc_trading_backtester、numpy、pandas、swordfish 及 worker_env 许可证环境读取 DEFAULT_SFDUMP。本地缓存加载后截取 5 条；worker 临时文件位于系统临时目录，不运行回测、不请求远端行情。",
+      "function": "fetch_data",
+      "parameters": {
+        "limit": 5,
+        "offset": 100
+      },
+      "path": "ddb.cffex.depth/v1/fetch/f0717f3d4142449ebc9c3afd6bdb3a21/fetch.py",
+      "verified_at": "2026-12-16T06:06:45.670614+00:00"
+    },
+    "fields": [
+      "askPrice",
+      "askProvider",
+      "askQty",
+      "askYTM",
+      "bidPrice",
+      "bidProvider",
+      "bidQty",
+      "bidYTM",
+      "closePrice",
+      "datetime",
+      "lastPrice",
+      "lastYTM",
+      "openInterest",
+      "openPrice",
+      "preSettlementPrice",
+      "prevPrice",
+      "settlementPrice",
+      "source",
+      "symbol",
+      "timestamp",
+      "turnover",
+      "volume"
+    ],
+    "samples": [
+      "ddb.cffex.depth/v1/samples/d1fad815e050f4dfa22c17f2cbc5b9a86b890eebc68d2952d1596bd8a01952e6.json"
+    ],
+    "schema": "ddb.cffex.depth/v1/schema.json"
+  },
+  "demo.person.flat@1": {
+    "description": "Synthetic flat person record",
+    "samples": [
+      "demo.person.flat/v1/samples/example.json"
+    ]
+  },
+  "demo.person.nested@1": {
+    "description": "Synthetic nested person record",
+    "samples": [
+      "demo.person.nested/v1/samples/example.json"
+    ]
+  },
+  "rates.cffex.depth@1": {
+    "description": "Rates studio.db 的 t_market_cffex_bf_depth 原始盘口记录；41 列，保留盘口 JSON 字符串、空值、零值及 NUL 字符。",
+    "fetch": {
+      "environment": "本机 Python 标准库 sqlite3，以 mode=ro 只读打开脚本 DEFAULT_DB 指定的 studio.db；参数化查询指定合约与交易日，保留提交脚本的非空盘口及开盘价筛选条件，按 id 排序并在 SQL 中 LIMIT 5。",
+      "function": "fetch_data",
+      "parameters": {
+        "instrument_id": "TL2612",
+        "limit": 5,
+        "trading_day": "2026-11-23"
+      },
+      "path": "rates.cffex.depth/v1/fetch/2df96fa72d834d77b7ef4544eb004404/fetch.py",
+      "verified_at": "2026-12-16T06:06:45.840086+00:00"
+    },
+    "fields": [
+      "action_day",
+      "arbi_type",
+      "ask_entry_list",
+      "ask_imply_volume",
+      "avg_price",
+      "bid_entry_list",
+      "bid_imply_volume",
+      "change_volume",
+      "close_price",
+      "curr_delta",
+      "highest_price",
+      "his_highest_price",
+      "his_lowest_price",
+      "id",
+      "init_volume",
+      "instrument_id",
+      "instrument_id1",
+      "instrument_id2",
+      "instrument_name",
+      "last_price",
+      "latest_volume",
+      "lower_limit_price",
+      "lowest_price",
+      "open_interest",
+      "open_price",
+      "pre_close_price",
+      "pre_delta",
+      "pre_open_interest",
+      "pre_settlement_price",
+      "recv_time",
+      "settlement_group_id",
+      "settlement_id",
+      "settlement_price",
+      "source_from",
+      "source_time",
+      "total_ask_volume",
+      "total_bid_volume",
+      "trading_day",
+      "turnover",
+      "upper_limit_price",
+      "volume"
+    ],
+    "samples": [
+      "rates.cffex.depth/v1/samples/73e68992f9ea18835a2b4d5227b43c4e2e137d32caca800c257b94dd8730d0f1.json"
+    ],
+    "schema": "rates.cffex.depth/v1/schema.json"
+  }
+}

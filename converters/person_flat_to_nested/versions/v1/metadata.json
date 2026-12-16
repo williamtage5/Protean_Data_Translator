@@ -1,0 +1,7 @@
+{
+  "approved_at": "2026-12-15T07:04:42.811034+00:00",
+  "approved_by": "bundled synthetic example",
+  "digest": "2c97c258542d775905d352b65406f469be18b767c31bc12d84b62218d4d2ec34",
+  "pair": "demo.person.flat@1>demo.person.nested@1#default",
+  "version": 1
+}

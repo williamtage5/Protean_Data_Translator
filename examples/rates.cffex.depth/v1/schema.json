@@ -1,0 +1,336 @@
+{
+  "fields": {
+    "action_day": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "arbi_type": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "ask_entry_list": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "ask_imply_volume": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "avg_price": {
+      "nullable": true,
+      "required": true,
+      "types": [
+        "null"
+      ]
+    },
+    "bid_entry_list": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "bid_imply_volume": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "change_volume": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "close_price": {
+      "nullable": true,
+      "required": true,
+      "types": [
+        "null"
+      ]
+    },
+    "curr_delta": {
+      "nullable": true,
+      "required": true,
+      "types": [
+        "null"
+      ]
+    },
+    "highest_price": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "his_highest_price": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "his_lowest_price": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "id": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "init_volume": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "instrument_id": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "instrument_id1": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "instrument_id2": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "instrument_name": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "last_price": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "latest_volume": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "lower_limit_price": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "lowest_price": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "open_interest": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "open_price": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "pre_close_price": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "pre_delta": {
+      "nullable": true,
+      "required": true,
+      "types": [
+        "null"
+      ]
+    },
+    "pre_open_interest": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "pre_settlement_price": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "recv_time": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "settlement_group_id": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "settlement_id": {
+      "nullable": true,
+      "required": true,
+      "types": [
+        "null"
+      ]
+    },
+    "settlement_price": {
+      "nullable": true,
+      "required": true,
+      "types": [
+        "null"
+      ]
+    },
+    "source_from": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "source_time": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "total_ask_volume": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "total_bid_volume": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "trading_day": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "turnover": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "upper_limit_price": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "volume": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    }
+  },
+  "record_count": 10,
+  "structure_digest": "8f920c1d74963e078834875e522c7fb904c36ec0fdd50962cbc8e16d3a7e09c6",
+  "top_level_fields": [
+    "action_day",
+    "arbi_type",
+    "ask_entry_list",
+    "ask_imply_volume",
+    "avg_price",
+    "bid_entry_list",
+    "bid_imply_volume",
+    "change_volume",
+    "close_price",
+    "curr_delta",
+    "highest_price",
+    "his_highest_price",
+    "his_lowest_price",
+    "id",
+    "init_volume",
+    "instrument_id",
+    "instrument_id1",
+    "instrument_id2",
+    "instrument_name",
+    "last_price",
+    "latest_volume",
+    "lower_limit_price",
+    "lowest_price",
+    "open_interest",
+    "open_price",
+    "pre_close_price",
+    "pre_delta",
+    "pre_open_interest",
+    "pre_settlement_price",
+    "recv_time",
+    "settlement_group_id",
+    "settlement_id",
+    "settlement_price",
+    "source_from",
+    "source_time",
+    "total_ask_volume",
+    "total_bid_volume",
+    "trading_day",
+    "turnover",
+    "upper_limit_price",
+    "volume"
+  ]
+}

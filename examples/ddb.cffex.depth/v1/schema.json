@@ -1,0 +1,184 @@
+{
+  "fields": {
+    "askPrice": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "list[float]"
+      ]
+    },
+    "askProvider": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "list[str]"
+      ]
+    },
+    "askQty": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "list[int]"
+      ]
+    },
+    "askYTM": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "list[float]"
+      ]
+    },
+    "bidPrice": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "list[float]"
+      ]
+    },
+    "bidProvider": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "list[str]"
+      ]
+    },
+    "bidQty": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "list[int]"
+      ]
+    },
+    "bidYTM": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "list[float]"
+      ]
+    },
+    "closePrice": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "datetime": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "lastPrice": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "lastYTM": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "openInterest": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "openPrice": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "preSettlementPrice": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "prevPrice": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "settlementPrice": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "source": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "symbol": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "str"
+      ]
+    },
+    "timestamp": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    },
+    "turnover": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "float"
+      ]
+    },
+    "volume": {
+      "nullable": false,
+      "required": true,
+      "types": [
+        "int"
+      ]
+    }
+  },
+  "record_count": 10,
+  "structure_digest": "d422258f27b4f757dc3d7538b14f49a0efc81bc243b1c40596851d95606debac",
+  "top_level_fields": [
+    "askPrice",
+    "askProvider",
+    "askQty",
+    "askYTM",
+    "bidPrice",
+    "bidProvider",
+    "bidQty",
+    "bidYTM",
+    "closePrice",
+    "datetime",
+    "lastPrice",
+    "lastYTM",
+    "openInterest",
+    "openPrice",
+    "preSettlementPrice",
+    "prevPrice",
+    "settlementPrice",
+    "source",
+    "symbol",
+    "timestamp",
+    "turnover",
+    "volume"
+  ]
+}

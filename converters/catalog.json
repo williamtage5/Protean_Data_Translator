@@ -1,0 +1,16 @@
+{
+  "ddb.cffex.depth@1>rates.cffex.depth@1#default": {
+    "active": 1,
+    "name": "ddb_cffex_depth_2_rates_cffex_depth",
+    "versions": {
+      "1": "f8bbee35aa56ba3d628d257845f8228ba71ec03e44a53a381938dc41207cf24f"
+    }
+  },
+  "demo.person.flat@1>demo.person.nested@1#default": {
+    "active": 1,
+    "name": "person_flat_to_nested",
+    "versions": {
+      "1": "2c97c258542d775905d352b65406f469be18b767c31bc12d84b62218d4d2ec34"
+    }
+  }
+}
